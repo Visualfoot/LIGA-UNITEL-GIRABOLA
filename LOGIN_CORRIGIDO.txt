@@ -1,0 +1,5 @@
+Credenciais de demonstração corrigidas e verificadas:
+E-mail: admin@visualfoot.ao
+Palavra-passe: VisualFoot@2026
+
+A conta foi recriada na base de dados e a palavra-passe foi testada antes do pacote ser gerado.
